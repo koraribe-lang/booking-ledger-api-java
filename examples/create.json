@@ -1,0 +1,5 @@
+{
+  "resourceId": "demo-room",
+  "units": 1,
+  "guestReference": "fake-guest-01"
+}
